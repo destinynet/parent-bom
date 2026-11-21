@@ -269,11 +269,6 @@
       </dependency>
       <dependency>
         <groupId>destiny</groupId>
-        <artifactId>destiny-iching</artifactId>
-        <version>${destiny.version}</version>
-      </dependency>
-      <dependency>
-        <groupId>destiny</groupId>
         <artifactId>destiny-oracles</artifactId>
         <version>${destiny.version}</version>
       </dependency>
